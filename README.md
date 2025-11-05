@@ -76,16 +76,7 @@
     <img src="https://res.cloudinary.com/ddjhcfx3e/image/upload/v1760334269/Screenshot_56_jgabdp.png" alt="icon">
 </div>
 
-<div id="Team">
-    <h2>Team Details</h2>   
-    <b>Team Number: </b><p>25AACR19</p>
-    <b>Senior Mentor:</b><p>Jathin</p>
-    <b>Junior Mentor:</b><p>Sachin</p>
-    <b>Team Member 1:</b><p>Satwika</p>
-    <b>Team Member 2:</b><p>Preetam</p>
-    <b>Team Member 3:</b><p>Sofia</p>
-    <b>Team Member 4:</b><p>Venkata Srikar</p>
-</div>
+
 <div id="cont">
     <h2>Contribution</h2>
     <b>*This section provides instructions and details on how to submit a contribution via a pull request. It is important to follow these guidelines to make sure your pull request is accepted.*</b>
