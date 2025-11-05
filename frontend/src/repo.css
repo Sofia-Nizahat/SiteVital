@@ -1,0 +1,206 @@
+.navbar {
+    background-color: var(--navy);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent);
+  }
+  
+  .logo span {
+    color: white;
+    margin-left: 5px;
+  }
+  
+  .nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: var(--accent);
+  }
+  
+
+  body {
+    background-color: var(--light);
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .repo-container {
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  .code-analysis{
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 1400px;
+    margin-top: 4rem;
+    }
+  
+  .repo-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: var(--dark);
+  }
+  
+  .repo-input-group {
+    display: flex;
+    gap: 12px;
+    max-width: 600px;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  
+  .repo-input-group input {
+    flex: 1;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid var(--gray);
+    border-radius: 8px;
+  }
+  
+  .repo-input-group button {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .repo-input-group button:hover {
+    background-color: #2563eb;
+  }
+  
+
+  .repo-results-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 800px;
+
+  }
+  
+  .repo-results-card h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+    color: var(--dark);
+  }
+  
+  .repo-score-main {
+    font-size: 64px;
+    font-weight: bold;
+    color: var(--success);
+    text-align: center;
+    margin: 30px 0;
+  }
+  
+  .repo-metrics {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+  
+  .repo-metric-card {
+    flex: 1;
+    background-color: #f1f5f9;
+    padding: 20px;
+    margin: 0 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+  }
+  
+  .repo-metric-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .metric-score {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--accent);
+  }
+  
+  .metric-label {
+    font-size: 14px;
+    color: var(--gray);
+    margin-top: 8px;
+  }
+  
+
+  .repo-issues h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--dark);
+  }
+  
+  .repo-issues ul {
+    padding-left: 20px;
+  }
+  
+  .repo-issues li {
+    color: var(--error);
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
+
+  .repo-selector h1{
+    margin-bottom: 0.5rem;
+  }
+.footer {
+  background-color: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1e293b;
+
+}
+.app-container-1 {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.content-wrapper{
+  flex: 1;
+}
+.loader {
+  height: 4px;
+  width: 130px;
+  --c:no-repeat linear-gradient(#6100ee 0 0);
+  background: var(--c),var(--c),#d7b8fc;
+  background-size: 60% 100%;
+  animation: l16 3s infinite;
+}
+@keyframes l16 {
+  0%   {background-position:-150% 0,-150% 0}
+  66%  {background-position: 250% 0,-150% 0}
+  100% {background-position: 250% 0, 250% 0}
+}

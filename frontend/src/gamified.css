@@ -1,0 +1,225 @@
+
+ header {
+  background-color: var(--navy);
+  color: white;
+  padding: 20px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.header-left {
+  flex-shrink: 0;
+}
+.header-right {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  display: flex;
+  gap: 16px;
+ color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+
+}
+
+.gamified-footer {
+  background-color: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1e293b;
+}
+
+    :root {
+      --navy: #0f172a;
+      --light-navy: #1e293b;
+      --bg: #f8fafc;
+      --xp-bg: #fef3c7;
+      --xp-color: #92400e;
+      --white: #ffffff;
+      --gray: #475569;
+      --blue: #3b82f6;
+      --green: #10b981;
+      --font: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    
+
+    header {
+      background-color: var(--navy);
+      color: white;
+      padding: 20px 40px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .heroG {
+      background-color: var(--navy);
+      color: white;
+      padding: 60px 60px;
+      text-align: left;
+    }
+
+    .heroG h1 {
+      font-size: 38px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .heroG p {
+      font-size: 16px;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      max-width: 500px;
+    }
+
+    .button-link {
+      background-color: #fef3c7;
+      color: #111827;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .heroG button:hover {
+      background-color: #fde68a;
+    }
+
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 40px;
+      justify-content: center;
+    }
+    
+
+    .tasks{
+      width: 300px;
+      height: 300px;
+      overflow-y: auto;
+    } 
+      .points {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      width: 350px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .tasks h2, .points h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--gray);
+    }
+
+    .task-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      background-color: #f9fafb;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .task-item:hover {
+      background-color: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    .task-item.completed {
+      background-color: #d1fae5;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    .task-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .task-label img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .xp-tag {
+      background-color: var(--xp-bg);
+      color: var(--xp-color);
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-size: 14px;
+    }
+
+    .points .xp-score {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: var(--navy);
+      text-align: center;
+    }
+
+    .progress-bar {
+      background-color: #e2e8f0;
+      border-radius: 10px;
+      height: 14px;
+      overflow: hidden;
+      margin: 12px 0 20px;
+    }
+
+    .progress-fill {
+      background-color: var(--green);
+      height: 100%;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 14px;
+      color: var(--gray);
+    }
+
+    .badge-icon {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .main-content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+   

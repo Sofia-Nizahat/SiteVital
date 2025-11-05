@@ -1,0 +1,218 @@
+.logsign {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.loginncontainer {
+  max-width: 400px;
+  width: 100%;
+  padding: 40px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background-color: #fff;
+  box-sizing: border-box;
+  text-align: left; 
+}
+
+
+.loginncontainer h1,
+.loginncontainer h2 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.loginncontainer h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.loginncontainer h2 {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.loginnform{
+  input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+}
+
+
+.loginncheckbox {
+  margin-right: 8px;
+}
+
+.loginnlabel label {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+
+.loginn-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1e293b;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+.loginn-btn:hover {
+  background-color: #334155;
+}
+
+
+.loginncontainer p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.loginncontainer a {
+  color: #3399ff;
+  text-decoration: none;
+}
+
+.loginncontainer a:hover {
+  text-decoration: underline;
+}
+
+
+
+.signncontainer {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+
+.signnbox {
+  width: 100%;
+  max-width: 400px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.signnbox h1 {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.signnbox p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+
+.signnemail-input {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+
+.signnbtn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1e293b;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 10px;
+}
+
+.signnbtn:hover {
+  background-color: #334155;
+}
+
+
+.signndivider {
+  text-align: center;
+  margin: 20px 0;
+  position: relative;
+  width: 100%;
+}
+
+.signndivider hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  margin: 0;
+  z-index: 1;
+}
+
+.signndivider span {
+  background: #fff;
+  padding: 0 10px;
+  position: relative;
+  z-index: 2;
+  font-size: 14px;
+  color: #555;
+}
+
+
+.signnoauth-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.signnoauth-button:hover {
+  background-color: #f1f1f1;
+}
+
+.signnoauth-button img {
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+
