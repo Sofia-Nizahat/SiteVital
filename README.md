@@ -9,7 +9,6 @@
     <a href="#req">- Requirements</a><br>
     <a href="#ins">- How to Use</a><br>
     <a href="#preview">- Preview</a><br>
-    <a href="#Team">- Team</a><br>
     <a href="#cont">- Contribution</a><br>
     <a href="#improve">- Improvements</a><br>
 </div>
